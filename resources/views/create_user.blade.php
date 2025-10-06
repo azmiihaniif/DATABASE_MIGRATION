@@ -4,9 +4,11 @@
 <div class="row justify-content-center w-100">
     <div class="col-md-8">
         <div class="card-custom">
+            <!-- Judul Form -->
             <h1 class="text-center mb-3 title-gradient">🚀 Form Pendaftaran Web Praktikum</h1>
-            <p class="text-center mb-3 text-muted mb-4">Tambahkan data Mahasiswa ✨</p>
+            <p class="text-center mb-3 text-subtitle">Tambahkan data Mahasiswa ✨</p>
 
+            <!-- Form -->
             <form action="{{ route('user.store') }}" method="POST">
                 @csrf
 
@@ -30,17 +32,37 @@
                     </select>
                 </div>
 
-                <!-- Tetap pakai btn-gradient -->
+                <!-- Tombol -->
                 <button type="submit" class="btn btn-gradient w-100 py-2">🚀 Simpan Pengguna</button>
             </form>
         </div>
     </div>
 </div>
 
-<!-- CSS khusus -->
+<!-- CSS Khusus -->
 <style>
+/* Navbar brand (atas kiri) */
+.navbar-brand,
+.navbar-brand span,
+.navbar-brand strong {
+    color: white !important;   /* teks navbar putih */
+}
+
+/* Judul utama */
+.title-gradient {
+    color: white !important;   /* teks judul putih */
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(31, 135, 205, 0.3); /* biar lebih jelas */
+}
+
+/* Subjudul */
+.text-subtitle {
+    color: #f1f1f1 !important; /* putih abu-abu lembut */
+}
+
+/* Tombol gradient */
 .btn-gradient {
-    background: #5bc0de; /* biru muda */
+    background: #5bc0de;
     border: none;
     color: white;
     font-weight: 500;
@@ -49,7 +71,7 @@
 }
 
 .btn-gradient:hover {
-    background: #31b0d5; /* biru muda lebih gelap saat hover */
+    background: #31b0d5;
 }
 </style>
 @endsection

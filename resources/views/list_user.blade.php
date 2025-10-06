@@ -16,9 +16,11 @@
 
 
         <!-- Tabel dengan warna biru muda -->
+   
         <div class="bg-blue-100 rounded-lg shadow overflow-hidden">
             @include('component/user_table', ['users' => $users])
         </div>
     </div>
 </div>
 @endsection
+
