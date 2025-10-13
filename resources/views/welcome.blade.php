@@ -38,7 +38,7 @@
                     </svg>
                 </div>
                 <h2 style="color: white; font-size: 24px; text-align: center;">
-  Halo saya Indah Febriana Della dengan NPM 2317051066 Prodi Ilmu Komputer.
+  Halo saya Azmii Haniifah dengan NPM 2317051028 Prodi Ilmu Komputer.
 </h1>
                 <div class="mt-16">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
