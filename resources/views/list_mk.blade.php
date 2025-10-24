@@ -78,14 +78,14 @@
         }
 
         .btn-hapus {
-            background-color: #ef4444;
+            background-color: #4463efff;
             color: white;
             border: none;
             cursor: pointer;
         }
 
         .btn-hapus:hover {
-            background-color: #dc2626;
+            background-color: #5686daff;
         }
 
         /* 🌸 Toast Notification Container */
@@ -102,7 +102,7 @@
         /* 🌸 Toast Notification Box */
         .toast {
             background-color: #fbcfe8; /* pink pastel */
-            color: #831843;
+            color: #6c3148ff;
             padding: 14px 24px;
             border-radius: 12px;
             box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
@@ -115,7 +115,7 @@
 
         .toast.error {
             background-color: #fda4af;
-            color: #7f1d1d;
+            color: #ae7575ff;
         }
 
         .toast.fade-out {

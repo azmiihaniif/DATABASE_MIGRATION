@@ -14,17 +14,17 @@
 
                 <div class="mb-3">
                     <label for="nama" class="form-label">Nama</label>
-                    <input type="text" class="form-control rounded-pill" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                    <input type="text" class="form-control rounded-pill text-dark" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
                 </div>
 
                 <div class="mb-3">
                     <label for="npm" class="form-label">NPM</label>
-                    <input type="text" class="form-control rounded-pill" id="npm" name="npm" placeholder="Masukkan NPM" required>
+                    <input type="text" class="form-control rounded-pill text-dark" id="npm" name="npm" placeholder="Masukkan NPM" required>
                 </div>
 
                 <div class="mb-4">
                     <label for="kelas_id" class="form-label">Kelas</label>
-                    <select id="kelas_id" name="kelas_id" class="form-select rounded-pill" required>
+                    <select id="kelas_id" name="kelas_id" class="form-select rounded-pill text-dark" required>
                         <option value="">-- Pilih Kelas --</option>
                         @foreach ($kelas as $kelasItem)
                             <option value="{{ $kelasItem->id }}">{{ $kelasItem->nama_kelas }}</option>
@@ -45,19 +45,19 @@
 .navbar-brand,
 .navbar-brand span,
 .navbar-brand strong {
-    color: white !important;   /* teks navbar putih */
+    color: white !important;
 }
 
 /* Judul utama */
 .title-gradient {
-    color: white !important;   /* teks judul putih */
+    color: black !important;
     font-weight: bold;
-    text-shadow: 1px 1px 3px rgba(31, 135, 205, 0.3); /* biar lebih jelas */
+    text-shadow: 1px 1px 3px rgba(31, 135, 205, 0.3);
 }
 
 /* Subjudul */
 .text-subtitle {
-    color: #f1f1f1 !important; /* putih abu-abu lembut */
+    color: #000000ff !important;
 }
 
 /* Tombol gradient */
@@ -72,6 +72,13 @@
 
 .btn-gradient:hover {
     background: #31b0d5;
+}
+
+/* Warna tulisan form menjadi hitam */
+.form-label,
+.form-control,
+.form-select {
+    color: black !important;
 }
 </style>
 @endsection

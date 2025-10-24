@@ -20,7 +20,7 @@
                         class="form-control border-2" 
                         placeholder="Contoh: Pemrograman Web Lanjut" 
                         required
-                        style="border-color: #ce93d8;"
+                        style="border-color: #e481d5ff;"
                     >
                 </div>
 
@@ -33,7 +33,7 @@
                         class="form-control border-2" 
                         placeholder="Masukkan jumlah SKS" 
                         required
-                        style="border-color: #f48fb1;"
+                        style="border-color: #d05b82ff;"
                     >
                 </div>
 
@@ -49,7 +49,7 @@
                     </button>
 
                     <a 
-                        href="{{ url('/matakuliah') }}" 
+                        href="{{ route('matakuliah.index') }}" 
                         class="btn px-4 py-2 fw-bold text-white ms-2" 
                         style="background: linear-gradient(90deg, #ce93d8, #f48fb1); border: none; transition: 0.3s;"
                         onmouseover="this.style.opacity='0.85'"
